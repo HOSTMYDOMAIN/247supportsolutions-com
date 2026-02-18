@@ -1,5 +1,5 @@
 /* ============================================
-   NovaTech Solutions — Technology Template
+   24/7 Support Solutions — Technology Template
    Color Scheme:
      Primary:   #2563eb
      Secondary: #1e40af
@@ -159,13 +159,15 @@ h3 { font-size: 1.35rem; }
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 36px;
+    min-width: 36px;
+    padding: 0 6px;
     height: 36px;
     background: linear-gradient(135deg, #2563eb, #3b82f6);
     color: #ffffff;
     font-weight: 800;
-    font-size: 0.85rem;
+    font-size: 0.75rem;
     border-radius: 8px;
+    white-space: nowrap;
 }
 
 .logo-text {

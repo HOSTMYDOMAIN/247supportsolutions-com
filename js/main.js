@@ -1,5 +1,5 @@
 /**
- * NovaTech Solutions — Main JavaScript
+ * 24/7 Support Solutions — Main JavaScript
  * No external dependencies.
  */
 
